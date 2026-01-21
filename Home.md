@@ -272,7 +272,7 @@ grob/
 
 ---
 
-## 🗺️ Roadmap & Future Work
+## Roadmap & Future Work
 
 ### Short Term
 - [ ] Complete JavaScript engine integration
